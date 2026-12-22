@@ -3,9 +3,9 @@
 cask "winkelcraft" do
   arch arm: "arm64", intel: "x64"
 
-  version "2026.12.1"
-  sha256 arm:   "d1d9252eba735043aaec3ede96d2a8012092465762f2b4958469517ad54df2e2",
-         intel: "628a2c3ed32b9b340c0ae03e62e19093ceaaa6400646de9f526136d4eb9dbf13"
+  version "2026.12.2"
+  sha256 arm:   "d4cdc6035a22170d8b8f080f700d4c03bb7b08df3fcde89449970ecf226a4e0a",
+         intel: "845539fdc603a18fa15ed5f4e0f20fcaa9f0259d7dffaadee8f3a5c217adc6a9"
 
   url "https://github.com/xinix/winkelcraft-releases/releases/download/v#{version}/winkelcraft-#{version}-mac-#{arch}.dmg",
       verified: "github.com/xinix/winkelcraft-releases/"
